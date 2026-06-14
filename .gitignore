@@ -1,0 +1,12 @@
+# Ignore system files
+.DS_Store
+
+# Ignore all files in projects/ by default
+projects/*
+
+# Whitelist only the referenced files in projects/
+!projects/0614.mp4
+!projects/web.mp4
+!projects/0529.mp4
+!projects/0209_2.mp4
+!projects/Screenshot_20260211-092454-01.jpeg

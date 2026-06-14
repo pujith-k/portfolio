@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pujith — Video Editor & Content Creator</title>
+  <meta name="description" content="Pujith is a freelance video editor specializing in cinematic storytelling, viral reels, AI-assisted editing, and brand films." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ===== NAV ===== -->
+  <nav class="nav" id="nav">
+    <a href="#hero" class="nav__logo">PUJITH<span class="accent-dot"></span></a>
+    <div class="nav__right">
+      <a href="#work" class="nav__link">Work</a>
+      <a href="#about" class="nav__link">About</a>
+      <a href="#reviews" class="nav__link">Reviews</a>
+      <a href="#contact" class="nav__link nav__link--cta">Hire Me</a>
+    </div>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </nav>
+
+  <div class="mobile-overlay" id="mobileOverlay">
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <!-- Motion Graphics Canvas -->
+    <div class="mograph" aria-hidden="true">
+      <div class="mg mg--rect-1"></div>
+      <div class="mg mg--rect-2"></div>
+      <div class="mg mg--circle-1"></div>
+      <div class="mg mg--circle-2"></div>
+      <div class="mg mg--circle-3"></div>
+      <div class="mg mg--dot-1"></div>
+      <div class="mg mg--dot-2"></div>
+      <div class="mg mg--dot-3"></div>
+      <div class="mg mg--dot-4"></div>
+      <div class="mg mg--line-h-1"></div>
+      <div class="mg mg--line-h-2"></div>
+      <div class="mg mg--line-v-1"></div>
+      <div class="mg mg--diamond"></div>
+      <svg class="mg mg--play-tri" viewBox="0 0 50 50"><polygon points="15,10 40,25 15,40" fill="none" stroke="#C8FF00" stroke-width="2.5"/></svg>
+      <svg class="mg mg--cross" viewBox="0 0 24 24"><line x1="4" y1="4" x2="20" y2="20" stroke="#0A0A0A" stroke-width="1.5"/><line x1="20" y1="4" x2="4" y2="20" stroke="#0A0A0A" stroke-width="1.5"/></svg>
+      <svg class="mg mg--waveform" viewBox="0 0 120 40">
+        <rect x="2" y="12" width="3" height="16" fill="#C8FF00" rx="1.5"><animate attributeName="height" values="16;30;8;24;16" dur="2s" repeatCount="indefinite"/><animate attributeName="y" values="12;5;16;8;12" dur="2s" repeatCount="indefinite"/></rect>
+        <rect x="9" y="8" width="3" height="24" fill="#C8FF00" rx="1.5"><animate attributeName="height" values="24;12;32;18;24" dur="2.2s" repeatCount="indefinite"/><animate attributeName="y" values="8;14;4;11;8" dur="2.2s" repeatCount="indefinite"/></rect>
+        <rect x="16" y="14" width="3" height="12" fill="#C8FF00" rx="1.5"><animate attributeName="height" values="12;28;6;20;12" dur="1.8s" repeatCount="indefinite"/><animate attributeName="y" values="14;6;17;10;14" dur="1.8s" repeatCount="indefinite"/></rect>
+        <rect x="23" y="6" width="3" height="28" fill="#C8FF00" rx="1.5"><animate attributeName="height" values="28;10;22;34;28" dur="2.5s" repeatCount="indefinite"/><animate attributeName="y" values="6;15;9;3;6" dur="2.5s" repeatCount="indefinite"/></rect>
+        <rect x="30" y="10" width="3" height="20" fill="#C8FF00" rx="1.5"><animate attributeName="height" values="20;32;14;26;20" dur="1.9s" repeatCount="indefinite"/><animate attributeName="y" values="10;4;13;7;10" dur="1.9s" repeatCount="indefinite"/></rect>
+        <rect x="37" y="16" width="3" height="8" fill="#C8FF00" rx="1.5"><animate attributeName="height" values="8;20;12;28;8" dur="2.3s" repeatCount="indefinite"/><animate attributeName="y" values="16;10;14;6;16" dur="2.3s" repeatCount="indefinite"/></rect>
+      </svg>
+      <svg class="mg mg--timeline" viewBox="0 0 300 6">
+        <rect width="300" height="2" y="2" fill="#E8E8E8" rx="1"/>
+        <rect width="0" height="2" y="2" fill="#C8FF00" rx="1"><animate attributeName="width" from="0" to="180" dur="3s" fill="freeze"/></rect>
+        <circle cy="3" r="4" fill="#C8FF00"><animate attributeName="cx" from="0" to="180" dur="3s" fill="freeze"/></circle>
+      </svg>
+    </div>
+
+
+    <div class="hero__center">
+      <!-- LEFT: Text -->
+      <div class="hero__text">
+        <span class="hero__intro mono">Hi, I'm Pujith —</span>
+        <h1 class="hero__heading">
+          <span class="hero__line">Video Editor</span>
+          <span class="hero__line hero__line--accent">&amp; Freelancer<span class="hero__cursor">_</span></span>
+        </h1>
+        <p class="hero__sub">I craft scroll-stopping reels, cinematic brand films, and AI-powered content that connects with audiences and drives real results.</p>
+        <div class="hero__actions">
+          <a href="#work" class="btn btn--primary">
+            <span>View My Work</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg>
+          </a>
+          <a href="#contact" class="btn btn--outline">Let's Talk</a>
+        </div>
+        <div class="hero__stats">
+          <div class="hero__stat-pill"><span class="hero__stat-num">20+</span><span class="mono">Projects</span></div>
+          <div class="hero__stat-pill"><span class="hero__stat-num">10+</span><span class="mono">Clients</span></div>
+          <div class="hero__stat-pill"><span class="hero__stat-num">2.5M+</span><span class="mono">Views</span></div>
+        </div>
+      </div>
+
+      <!-- RIGHT: Showreel column with all floating UI anchored relative to it -->
+      <div class="hero__showreel-col">
+        <!-- Sparkle stars above showreel -->
+        <svg class="ed-sparkle ed-sparkle--1" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2 7 7 2-7 2-2 7-2-7-7-2 7-2z" fill="#0A0A0A"/></svg>
+        <svg class="ed-sparkle ed-sparkle--2" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2 7 7 2-7 2-2 7-2-7-7-2 7-2z" fill="#0A0A0A"/></svg>
+        <svg class="ed-sparkle ed-sparkle--3" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1l1.5 5 5 1.5-5 1.5L8 15l-1.5-5-5-1.5 5-1.5z" fill="#C8FF00"/></svg>
+
+
+        <!-- Cursor 1 — appears top-left of showreel -->
+        <svg class="ed-cursor ed-cursor--1" viewBox="0 0 24 28" aria-hidden="true"><path d="M5 1L21 14L13 15.5L10 25L5 1Z" fill="#0A0A0A"/></svg>
+
+        <!-- Vertical toolbar — left side of showreel, perfectly aligned -->
+        <div class="ed-toolbar" aria-hidden="true">
+          <div class="ed-tool">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#666" stroke-width="1.5" stroke-linecap="round"><path d="M3 21l9-9m0 0l5-5-5 5-1.5 1.5M9 6L8 5l-5 5 1 1"/><path d="M20 10l1-1-5-5-1 1"/></svg>
+          </div>
+          <div class="ed-tool">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#666" stroke-width="1.5" stroke-linecap="round"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 .49-3.87"/></svg>
+          </div>
+          <div class="ed-tool ed-tool--active">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke-width="1.5" stroke-linecap="round"><circle cx="6" cy="6" r="3" stroke="#0A0A0A"/><circle cx="6" cy="18" r="3" stroke="#0A0A0A"/><line x1="20" y1="4" x2="8.12" y2="15.88" stroke="#0A0A0A"/><line x1="14.47" y1="14.48" x2="20" y2="20" stroke="#0A0A0A"/></svg>
+          </div>
+          <div class="ed-tool">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#666" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+          </div>
+          <div class="ed-tool">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#666" stroke-width="1.5" stroke-linecap="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+          </div>
+        </div>
+
+        <!-- Showreel window -->
+        <div class="showreel-glow"></div>
+        <div class="win win--showreel">
+          <div class="win__bar">
+            <div class="win__dots"><span></span><span></span><span></span></div>
+            <div class="win__title mono">showreel.mp4</div>
+            <div class="win__spacer"></div>
+          </div>
+          <div class="showreel">
+            <video class="showreel__video" src="projects/0614.mp4#t=0.1" preload="metadata" playsinline></video>
+            <div class="showreel__overlay">
+              <div class="showreel__play-ring">
+                <button class="showreel__play" aria-label="Play showreel">
+                  <svg width="28" height="28" viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19" fill="white"/></svg>
+                </button>
+              </div>
+              <span class="showreel__label mono">Play Showreel</span>
+            </div>
+            <div class="showreel__scanlines"></div>
+            <div class="showreel__badge showreel__badge--fps mono">60 FPS</div>
+            <div class="showreel__badge showreel__badge--4k mono">4K</div>
+          </div>
+        </div>
+
+        <!-- Cursor 2 — lower right of showreel -->
+        <svg class="ed-cursor ed-cursor--2" viewBox="0 0 24 28" aria-hidden="true"><path d="M5 1L21 14L13 15.5L10 25L5 1Z" fill="#0A0A0A"/></svg>
+
+        <!-- Timeline panel — directly below the showreel window -->
+        <div class="ed-timeline" aria-hidden="true">
+          <div class="ed-timeline__controls">
+            <span class="mono ed-timeline__tc">00:34:587</span>
+            <div class="ed-tl-btns">
+              <svg width="12" height="12" viewBox="0 0 24 24"><polygon points="19,20 9,12 19,4" fill="#555"/><line x1="5" y1="4" x2="5" y2="20" stroke="#555" stroke-width="2"/></svg>
+              <svg class="ed-tl-play" width="14" height="14" viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21" fill="#C8FF00"/></svg>
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#555" stroke-width="1.5"><polyline points="17,1 21,5 17,9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7,23 3,19 7,15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>
+            </div>
+            <span class="ed-tl-anim mono">⏺ Start animating</span>
+          </div>
+          <div class="ed-timeline__tracks">
+            <div class="ed-track">
+              <span class="ed-track__label"><span class="ed-track__check">✓</span>Video Footage</span>
+              <div class="ed-track__strip">
+                <div class="ed-thumb"></div><div class="ed-thumb"></div><div class="ed-thumb"></div>
+                <div class="ed-thumb"></div><div class="ed-thumb"></div><div class="ed-thumb"></div>
+                <div class="ed-thumb"></div><div class="ed-thumb"></div>
+              </div>
+              <div class="ed-track__icons">
+                <svg width="11" height="11" viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" fill="none" stroke="#aaa" stroke-width="1.5"/><circle cx="12" cy="12" r="3" fill="none" stroke="#aaa" stroke-width="1.5"/></svg>
+                <svg width="11" height="11" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2" fill="none" stroke="#aaa" stroke-width="1.5"/><path d="M7 11V7a5 5 0 0 1 10 0v4" fill="none" stroke="#aaa" stroke-width="1.5"/></svg>
+              </div>
+            </div>
+            <div class="ed-track ed-track--kf">
+              <span class="ed-track__label mono" style="color:#aaa;font-size:.5rem">◆ Scale X</span>
+              <div class="ed-kf-row">
+                <span class="ed-kf-diamond" style="left:18%"></span>
+                <span class="ed-kf-diamond" style="left:42%"></span>
+                <span class="ed-kf-diamond ed-kf-diamond--active" style="left:68%"></span>
+              </div>
+            </div>
+            <div class="ed-track">
+              <span class="ed-track__label"><span class="ed-track__note">♪</span>Commercial Sound</span>
+              <div class="ed-track__strip ed-track__strip--audio"><div class="ed-audio-wave"></div></div>
+            </div>
+          </div>
+        </div>
+      </div><!-- end .hero__showreel-col -->
+    </div><!-- end .hero__center -->
+
+    <!-- Bottom strip -->
+    <div class="hero__bottom">
+      <div class="hero__bottom-item">
+        <span class="mono">Based in</span>
+        <strong>India</strong>
+      </div>
+      <div class="hero__scroll">
+        <div class="hero__scroll-line"></div>
+        <span class="mono">Scroll</span>
+      </div>
+      <div class="hero__bottom-item hero__bottom-item--right">
+        <span class="mono">Specializing in</span>
+        <strong>Visual Storytelling</strong>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MARQUEE ===== -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>VIDEO EDITING</span><span class="marquee__dot">✦</span>
+      <span>COLOR GRADING</span><span class="marquee__dot">✦</span>
+      <span>MOTION GRAPHICS</span><span class="marquee__dot">✦</span>
+      <span>SOUND DESIGN</span><span class="marquee__dot">✦</span>
+      <span>AI-ASSISTED</span><span class="marquee__dot">✦</span>
+      <span>BRAND FILMS</span><span class="marquee__dot">✦</span>
+      <span>SOCIAL REELS</span><span class="marquee__dot">✦</span>
+      <span>VFX</span><span class="marquee__dot">✦</span>
+      <span>VIDEO EDITING</span><span class="marquee__dot">✦</span>
+      <span>COLOR GRADING</span><span class="marquee__dot">✦</span>
+      <span>MOTION GRAPHICS</span><span class="marquee__dot">✦</span>
+      <span>SOUND DESIGN</span><span class="marquee__dot">✦</span>
+      <span>AI-ASSISTED</span><span class="marquee__dot">✦</span>
+      <span>BRAND FILMS</span><span class="marquee__dot">✦</span>
+      <span>SOCIAL REELS</span><span class="marquee__dot">✦</span>
+      <span>VFX</span><span class="marquee__dot">✦</span>
+    </div>
+  </div>
+
+  <!-- ===== WORK ===== -->
+  <section class="work" id="work">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-head__label mono">// Selected Work</span>
+        <h2 class="section-head__title">Featured<br/>Projects</h2>
+        <div class="divider"><span></span><span></span></div>
+      </div>
+
+      <article class="project project--wide reveal">
+        <div class="win win--project">
+          <div class="win__bar">
+            <div class="win__dots"><span></span><span></span><span></span></div>
+            <div class="win__title mono">ai_voice_over.proj</div>
+            <div class="win__spacer"></div>
+          </div>
+          <div class="project__body project__body--wide">
+            <div class="project__media" data-video="projects/web.mp4">
+              <video class="project__video video-contain" src="projects/web.mp4" poster="projects/Screenshot_20260211-092454-01.jpeg" preload="metadata" playsinline></video>
+              <div class="project__media-overlay"><span class="project__play-icon">▶</span></div>
+              <div class="project__media-gradient"></div>
+            </div>
+            <div class="project__info">
+              <div class="project__tags">
+                <span class="tag">AI Voice Over</span>
+                <span class="tag tag--accent">Reels</span>
+              </div>
+              <h3 class="project__title">AI Voice Over Reel</h3>
+              <p class="project__desc">Engaging reels featuring high-quality AI-generated voiceovers, synchronized caption overlays, and dynamic pacing designed for high viewer retention.</p>
+              <a href="#" class="project__link" data-video="projects/web.mp4">View Project <span class="arrow">↗</span></a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <div class="project-grid">
+        <article class="project reveal">
+          <div class="win win--project">
+            <div class="win__bar">
+              <div class="win__dots"><span></span><span></span><span></span></div>
+              <div class="win__title mono">instagram_reel_0529.proj</div>
+              <div class="win__spacer"></div>
+            </div>
+            <div class="project__inner">
+              <div class="project__media" data-video="projects/0529.mp4">
+                <video class="project__video" src="projects/0529.mp4#t=0.1" preload="metadata" playsinline></video>
+                <div class="project__media-overlay"><span class="project__play-icon">▶</span></div>
+                <div class="project__media-gradient"></div>
+              </div>
+              <div class="project__info">
+                <div class="project__tags">
+                  <span class="tag">Instagram Reel</span>
+                  <span class="tag tag--accent">Short Form</span>
+                </div>
+                <h3 class="project__title">Instagram Reel</h3>
+                <p class="project__desc">A high-energy, scroll-stopping Instagram Reel featuring fast-paced cuts, synchronized caption overlays, and engaging sound design optimized for maximum social media reach.</p>
+                <a href="#" class="project__link" data-video="projects/0529.mp4">View Project <span class="arrow">↗</span></a>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="project reveal">
+          <div class="win win--project">
+            <div class="win__bar">
+              <div class="win__dots"><span></span><span></span><span></span></div>
+              <div class="win__title mono">travel_video.proj</div>
+              <div class="win__spacer"></div>
+            </div>
+            <div class="project__inner">
+              <div class="project__media" data-video="projects/0209_2.mp4">
+                <video class="project__video video-contain" src="projects/0209_2.mp4#t=0.1" preload="metadata" playsinline></video>
+                <div class="project__media-overlay"><span class="project__play-icon">▶</span></div>
+                <div class="project__media-gradient"></div>
+              </div>
+              <div class="project__info">
+                <div class="project__tags">
+                  <span class="tag">Travel Film</span>
+                  <span class="tag tag--accent">Cinematic</span>
+                </div>
+                <h3 class="project__title">Travel Video</h3>
+                <p class="project__desc">Premium travel and lifestyle narrative — capturing stunning environments with dynamic pacing, sound design, and custom color grading.</p>
+                <a href="#" class="project__link" data-video="projects/0209_2.mp4">View Project <span class="arrow">↗</span></a>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-head__label mono">// About Me</span>
+        <h2 class="section-head__title">The Editor Behind<br/>The Cuts</h2>
+        <div class="divider"><span></span><span></span></div>
+      </div>
+      <div class="about__grid">
+        <div class="about__left reveal">
+          <div class="about__avatar-wrap">
+            <div class="win win--avatar">
+              <div class="win__bar">
+                <div class="win__dots"><span></span><span></span><span></span></div>
+                <div class="win__title mono">me.png</div>
+                <div class="win__spacer"></div>
+              </div>
+              <div class="win__body about__avatar-body">
+                <svg viewBox="0 0 100 110" class="avatar-illustration">
+                  <circle cx="50" cy="35" r="22" fill="none" stroke="#0A0A0A" stroke-width="2.5"/>
+                  <path d="M28 30 Q28 10 50 10 Q72 10 72 30" fill="#0A0A0A"/>
+                  <circle cx="42" cy="37" r="7.5" fill="none" stroke="#0A0A0A" stroke-width="2"/>
+                  <circle cx="58" cy="37" r="7.5" fill="none" stroke="#0A0A0A" stroke-width="2"/>
+                  <line x1="49.5" y1="37" x2="50.5" y2="37" stroke="#0A0A0A" stroke-width="2"/>
+                  <circle cx="42" cy="37" r="2.5" fill="#0A0A0A"/>
+                  <circle cx="58" cy="37" r="2.5" fill="#0A0A0A"/>
+                  <path d="M44 46 Q50 50 56 46" fill="none" stroke="#0A0A0A" stroke-width="2" stroke-linecap="round"/>
+                  <line x1="50" y1="57" x2="50" y2="78" stroke="#0A0A0A" stroke-width="2.5"/>
+                  <path d="M50 65 L32 74" stroke="#0A0A0A" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M50 65 L68 58 L74 50" stroke="#0A0A0A" stroke-width="2" stroke-linecap="round" fill="none"/>
+                  <line x1="50" y1="78" x2="38" y2="100" stroke="#0A0A0A" stroke-width="2.5"/>
+                  <line x1="50" y1="78" x2="62" y2="100" stroke="#0A0A0A" stroke-width="2.5"/>
+                </svg>
+                <span class="me-badge">ME</span>
+              </div>
+            </div>
+          </div>
+          <div class="tools-wrap">
+            <span class="mono tools-label">// Tools I Use</span>
+            <div class="tools">
+              <span class="tag tag--tool">Premiere Pro</span>
+              <span class="tag tag--tool">After Effects</span>
+              <span class="tag tag--tool">DaVinci Resolve</span>
+              <span class="tag tag--tool">Photoshop</span>
+              <span class="tag tag--tool">Runway ML</span>
+              <span class="tag tag--tool">CapCut</span>
+            </div>
+          </div>
+        </div>
+        <div class="about__right reveal">
+          <div class="win win--bio">
+            <div class="win__bar">
+              <div class="win__dots"><span></span><span></span><span></span></div>
+              <div class="win__title mono">about_pujith.md</div>
+              <div class="win__spacer"></div>
+            </div>
+            <div class="win__body">
+              <p class="bio-text"><strong>I'm Pujith</strong> — a freelance video editor and content creator with a passion for visual storytelling that moves people.</p>
+              <p class="bio-text">Through years of experience, I combine technical precision with creative intuition. Every cut, transition, and grade is intentional — designed to make the audience <em>feel</em> something.</p>
+              <p class="bio-text bio-text--muted">I stay ahead of the curve by integrating AI-assisted workflows, ensuring every project benefits from both human creativity and technological innovation.</p>
+              <div class="stats">
+                <div class="stat"><span class="stat__number" data-target="1.5">0</span><span class="stat__label mono">Years Exp.</span></div>
+                <div class="stat"><div class="stat__row"><span class="stat__number" data-target="20">0</span><span class="stat__suffix">+</span></div><span class="stat__label mono">Projects</span></div>
+                <div class="stat"><div class="stat__row"><span class="stat__number" data-target="10">0</span><span class="stat__suffix">+</span></div><span class="stat__label mono">Happy Clients</span></div>
+              </div>
+              <div class="philosophy">
+                <span class="mono philosophy__label">// My Philosophy</span>
+                <blockquote class="philosophy__quote">"Great editing is invisible. The audience should feel the story, not the cuts."</blockquote>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== REVIEWS ===== -->
+  <section class="reviews" id="reviews">
+    <div class="container">
+      <div class="section-head section-head--center reveal">
+        <span class="section-head__label mono">// What People Say</span>
+        <h2 class="section-head__title">Client Reviews</h2>
+        <div class="divider divider--center"><span></span><span></span></div>
+      </div>
+      <div class="reviews__grid">
+        <div class="review-card reveal">
+          <div class="review-card__stars">★★★★★</div>
+          <p class="review-card__text">"Pujith transformed our raw footage into something cinematic and emotionally compelling. His attention to pacing and sound design elevated our entire brand campaign."</p>
+          <div class="review-card__author"><strong>— Arjun M.</strong><span class="mono">Creative Director, StudioArc</span></div>
+        </div>
+        <div class="review-card reveal">
+          <div class="review-card__stars">★★★★★</div>
+          <p class="review-card__text">"Working with Pujith is like having a creative partner who truly understands the vision. Fast turnaround, exceptional quality, and always pushes creative boundaries."</p>
+          <div class="review-card__author"><strong>— Priya S.</strong><span class="mono">Content Lead, NovaBrand</span></div>
+        </div>
+        <div class="review-card reveal">
+          <div class="review-card__stars">★★★★★</div>
+          <p class="review-card__text">"The reels Pujith created for our launch went viral — 2M+ views in the first week. He has an incredible instinct for what works on social media."</p>
+          <div class="review-card__author"><strong>— Karan D.</strong><span class="mono">Founder, HypeMedia</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-head section-head--center reveal">
+        <span class="section-head__label mono">// Get In Touch</span>
+        <h2 class="section-head__title">Let's Create<br/>Something Great</h2>
+        <div class="divider divider--center"><span></span><span></span></div>
+      </div>
+      <div class="contact__grid">
+        <div class="contact__form-wrap reveal">
+          <div class="win win--contact">
+            <div class="win__bar">
+              <div class="win__dots"><span></span><span></span><span></span></div>
+              <div class="win__title mono">new_message.txt</div>
+              <div class="win__spacer"></div>
+            </div>
+            <div class="win__body">
+              <form class="form" id="contactForm">
+                <div class="form__group"><label class="form__label mono" for="name">Name</label><input type="text" id="name" class="form__input" placeholder="Your name" required /></div>
+                <div class="form__group"><label class="form__label mono" for="email">Email</label><input type="email" id="email" class="form__input" placeholder="you@email.com" required /></div>
+                <div class="form__group"><label class="form__label mono" for="message">Message</label><textarea id="message" class="form__input form__textarea" placeholder="Tell me about your project..." rows="5" required></textarea></div>
+                <button type="submit" class="btn btn--primary btn--full" id="submitBtn">Send Message →</button>
+              </form>
+              <div class="form__success" id="formSuccess"><span class="form__success-icon">✓</span><p>Message sent! I'll get back to you soon.</p></div>
+            </div>
+          </div>
+        </div>
+        <div class="contact__info reveal">
+          <p class="contact__tagline">Have a project in mind? Let's chat about how we can bring your vision to life.</p>
+          <div class="contact__socials">
+            <span class="mono contact__socials-label">// Find Me On</span>
+            <div class="contact__socials-list">
+              <a href="mailto:dopamineditzz@gmail.com" class="social-pill"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>Email</a>
+              <a href="https://www.instagram.com/dopamine_editzz/" target="_blank" rel="noopener noreferrer" class="social-pill"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="1.5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor"/></svg>Instagram</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer__stripe"><span style="background:#C8FF00"></span><span style="background:#0A0A0A"></span><span style="background:#FFF"></span><span style="background:#888"></span><span style="background:#C8FF00"></span><span style="background:#0A0A0A"></span></div>
+    <div class="footer__inner container">
+      <span class="mono footer__copy">© 2026 Pujith. All rights reserved.</span>
+      <span class="footer__tagline">Crafted with passion & precision.</span>
+      <button class="back-top" id="backToTop" aria-label="Back to top">↑</button>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
